@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zunda English Automation</title>
+<style>
+  body { font-family: sans-serif; line-height: 1.8; max-width: 760px;
+         margin: 0 auto; padding: 2rem 1.25rem; color: #222; }
+  h1 { font-size: 1.8rem; }
+  h2 { font-size: 1.25rem; margin-top: 2rem; }
+  a { color: #0b57d0; }
+  footer { margin-top: 3rem; font-size: 0.9rem; color: #555; }
+</style>
+</head>
+<body>
+<h1>Zunda English Automation</h1>
+
+<p>
+  Zunda English Automation は、日本語話者向けの英語学習 YouTube Shorts を
+  自動生成し、運営者自身の YouTube チャンネルへ投稿するシステムです。
+  映画や海外エンタメの話題に関連する英語フレーズを、短い動画で紹介します。
+</p>
+
+<h2>仕組み</h2>
+<ul>
+  <li><strong>台本生成</strong>: 英語フレーズ、意味、解説、例文、会話文を含む台本を自動生成します。</li>
+  <li><strong>画像生成</strong>: Cloudflare Workers AI を利用して、動画用のイラストを生成します。</li>
+  <li><strong>音声生成</strong>: 英語の会話音声と日本語のナレーション音声を合成します。</li>
+  <li><strong>動画生成</strong>: 生成した台本・画像・音声を組み合わせて、縦型の Shorts 動画を作成します。</li>
+  <li><strong>YouTube 投稿</strong>: YouTube Data API v3 を利用し、OAuth 認証によって運営者自身のチャンネルへ動画を投稿します。</li>
+</ul>
+
+<p>
+  投稿は GitHub Actions 上で実行され、同じフレーズを繰り返し投稿しないよう、
+  投稿済みフレーズと動画の履歴を記録しています。
+</p>
+
+<h2>プライバシーについて</h2>
+<p>
+  本システムが利用する情報とその取り扱いについては、
+  <a href="privacy.html">プライバシーポリシー</a>をご覧ください。
+</p>
+
+<footer>
+  <p>お問い合わせ: <a href="mailto:zundaen9lish@gmail.com">zundaen9lish@gmail.com</a></p>
+</footer>
+</body>
+</html>

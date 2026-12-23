@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>プライバシーポリシー | Zunda English Automation</title>
+<style>
+  body { font-family: sans-serif; line-height: 1.8; max-width: 760px;
+         margin: 0 auto; padding: 2rem 1.25rem; color: #222; }
+  h1 { font-size: 1.6rem; }
+  h2 { font-size: 1.2rem; margin-top: 2rem; }
+  a { color: #0b57d0; }
+  footer { margin-top: 3rem; font-size: 0.9rem; color: #555; }
+</style>
+</head>
+<body>
+<h1>プライバシーポリシー</h1>
+<p>
+  本ポリシーは、英語学習 YouTube Shorts の自動生成・投稿システム
+  「Zunda English Automation」（以下「本システム」）における情報の取り扱いを
+  説明するものです。
+</p>
+
+<h2>1. YouTube OAuth 認証を利用する目的</h2>
+<p>
+  本システムは、運営者自身の YouTube チャンネルへ動画を投稿するために、
+  YouTube Data API v3 と Google の OAuth 認証を利用します。
+  要求する権限は、YouTube への動画アップロードに必要な範囲
+  （<code>https://www.googleapis.com/auth/youtube.upload</code>）のみです。
+</p>
+
+<h2>2. 利用する情報</h2>
+<ul>
+  <li>YouTube への動画投稿に必要な OAuth 認証情報（クライアント ID、クライアントシークレット、リフレッシュトークン）</li>
+  <li>投稿する動画ファイルと、そのタイトル・説明文・タグ</li>
+  <li>投稿済みフレーズと投稿した動画の ID・URL などの投稿履歴</li>
+</ul>
+<p>
+  本システムは、視聴者や第三者の個人情報を収集しません。
+  運営者以外のユーザーの YouTube アカウント情報にアクセスすることもありません。
+</p>
+
+<h2>3. 認証情報の管理</h2>
+<p>
+  OAuth 認証情報は GitHub Secrets に保存し、GitHub Actions の実行時にのみ
+  環境変数として利用します。認証情報をソースコードや公開ページに記載することはありません。
+</p>
+
+<h2>4. 第三者への提供</h2>
+<p>
+  取得した認証情報や投稿履歴を、第三者に販売・提供することはありません。
+  動画の投稿に必要な範囲で、Google（YouTube）へ動画データとメタデータを送信します。
+  また、動画生成のために、台本や画像生成の入力を外部サービス
+  （Cloudflare Workers AI など）へ送信する場合がありますが、
+  OAuth 認証情報をそれらのサービスへ送信することはありません。
+</p>
+
+<h2>5. データの保存・利用・削除</h2>
+<ul>
+  <li>投稿履歴（フレーズ、動画 ID、URL、投稿日時）は、重複投稿を防ぐ目的でリポジトリ内に保存します。</li>
+  <li>生成した動画や台本などの中間ファイルは、GitHub Actions の実行環境とアーティファクトに一時的に保存されます。</li>
+  <li>OAuth 認証情報は、運営者が GitHub Secrets から削除するか、Google アカウント側でアクセスを取り消すまで保持されます。</li>
+  <li>投稿済み動画は YouTube 上に残ります。削除する場合は YouTube の管理画面から運営者が行います。</li>
+</ul>
+
+<h2>6. OAuth 認証の取り消し方法</h2>
+<p>
+  Google アカウントの
+  <a href="https://myaccount.google.com/permissions">サードパーティ製アプリとサービス</a>
+  のページから、本システムへのアクセスをいつでも取り消すことができます。
+  取り消し後は、本システムから YouTube への投稿は行われません。
+</p>
+
+<h2>7. お問い合わせ</h2>
+<p>
+  本ポリシーに関するお問い合わせは、次の連絡先までお願いします。<br>
+  メール: <a href="mailto:zundaen9lish@gmail.com">zundaen9lish@gmail.com</a>
+</p>
+
+<footer>
+  <p><a href="index.html">Zunda English Automation トップへ戻る</a></p>
+</footer>
+</body>
+</html>
